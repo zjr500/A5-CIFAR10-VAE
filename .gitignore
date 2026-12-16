@@ -1,8 +1,16 @@
+# Experiment data and outputs
 /data/
 /checkpoints/
 /results/
-/.vscode/
+
+# Python
 __pycache__/
 *.py[cod]
+.pytest_cache/
 .venv/
+
+# Local environment and IDE
 .env
+.env.*
+/.vscode/
+/.idea/
